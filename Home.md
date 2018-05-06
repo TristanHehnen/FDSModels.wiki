@@ -12,6 +12,8 @@ T.P. Pandya and F.J. Weinberg, *The Study of the Structure of Laminar Diffusion 
 
 ## Wolfhard Parker Burner
 
-Was used to study the structure of the reaction zone of diffusion flames.
+Was used to study the structure of the reaction zone of diffusion flames. Two inlet pipes with a rectangular cross section of 50 mm * 7 mm, where mounted next to each other so that the long edges were touching at the lower end of the apparatus. One of these inlets provided a stream of oxygen, while the other provided a combustible gas, hydrogen or ammonia. Both inlets were positioned within an enclosure that allowed at stream of nitrogen to flow around both inlets and the combustion region, in the same direction as the as the upward combustion products. Thus, a flat flame could be created such that the reaction zones could be studied via spectroscopy measurements.
+
+The simulation file contains two VENTs at the bottom in the same orientation as the experiement. Gas flow velocities are set to 20 cm/s.
 
 H. G. Wolfhard and W, G. Parker, *A New Technique for the Spectroscopic Examination of Flames at Normal Pressures*, The Proccedings Of The Physical Society Vol - 62, pp. 722-730, 1949, URL: https://archive.org/details/in.ernet.dli.2015.25799
