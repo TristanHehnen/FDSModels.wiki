@@ -5,7 +5,7 @@ This repository is a collection of various input files for the [Fire Dynamics Si
 
 ## McCaffrey Plume
 
-Plume equations are important models in the field of fire safety engineering. They are used in hand calculations and zone models, to assess and design smoke control measures for fire risk assessments.
+Plume equations are important models in the field of fire safety engineering. They are used in hand calculations and zone models, to assess and design smoke control measures for facilities during fire risk assessments.
 
 ### Simulation input:
 Simple representation of McCaffreys experiments on purely buoyant diffusion flames. The mesh consists of cube-shaped cells with an edge length of 2 cm. 
