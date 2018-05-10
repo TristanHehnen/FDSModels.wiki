@@ -5,7 +5,10 @@ This repository is a collection of various input files for the [Fire Dynamics Si
 
 ## McCaffrey Plume
 
-Counter-flow diffusion flame burner.
+Plume equations are important models in the field of fire safety engineering. They are used in hand calculations and zone models, to assess and design smoke control measures for fire risk assessments.
+
+### Simulation input:
+Simple representation of McCaffreys experiments on purely buoyant diffusion flames. The mesh consists of cube-shaped cells with an edge length of 2 cm. 
 
 McCaffrey, Bernard J., *Purely Buoyant Diffusion Flames: Some Experimental Results*, National Bureau of Standards,  NBSIR 79-1910, 1979-10-01, URL: https://archive.org/details/purelybuoyantdif7919mcca
 
