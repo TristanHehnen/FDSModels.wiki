@@ -7,10 +7,20 @@ This repository is a collection of various input files for the [Fire Dynamics Si
 
 Plume equations are important models in the field of fire safety engineering. They are used in hand calculations and zone models, to assess and design smoke control measures for facilities during fire risk assessments. One well known, and widely used, plume model is the "McCaffrey Plume". 
 
-McCaffrey performed experiments with a natural gas burner. He measured gas temperatures and velocities in the near field of purely buoyant diffusion flames. Based on center line measurements and photographs, into three distinct regions: continous flame, intermittend and plume. Different energy release rates were scaled to a "universal" fire, with length and velocity normalised by the energy release.
+McCaffrey performed experiments with a natural gas burner. He measured gas temperatures and velocities in the near field of purely buoyant diffusion flames. Based on center line measurements and photographs, he divided the plume into three distinct regions: continous flame, intermittend and plume. Different energy release rates were scaled to a "universal" fire, with length and velocity normalised by the energy release.
+
+The experiments had been performed with poruos refractory burner to reduce the gas momentum at injection to as low a value as possible. It had an edge length of 30 cm of the squard top surface and was located 75 cm above the laboratories floor. Temperatures had been measured with thermocouples, velocities were measured with bidirectional probes. The instruments were located in the plumes center line, but could be moved horizontally and vertically. Values obtained by the velocity measurements were averaged over 100 s. The temperature values were collected with 1.0 mm diameter thermocouples, but no further damping was performed.
 
 ### Simulation input:
-Simple representation of McCaffreys experiments on purely buoyant diffusion flames. The mesh consists of cube-shaped cells with an edge length of 2 cm. 
+Simple representation of McCaffreys experiments on purely buoyant diffusion flames. The mesh consists of cube-shaped cells with an edge length of 2 cm. It is shifted by 1 cm, so that the burner surface is covered by 15 cells in *x* and *y*. The geometric origin (0,0,0) is located on top of the burner in the surface center.
+
+Devices to gather temperature and velocity data are located in the cell centers of the plume center line, in a device tree. The first device is located in the second cell above the burner surface. The vertical distances between the devices is 10 cm, within the tree.
+
+The burners top surface is located 74 cm above the ground, due to the restrictions imposed by the cell size.
+
+Five surfaces (SURF) are predefined to easily switch between the setups, described by McCaffrey.
+
+Slices allow to easily extract information on gas temperatures and velocities in the xz and yz planes.
 
 McCaffrey, Bernard J., *Purely Buoyant Diffusion Flames: Some Experimental Results*, National Bureau of Standards,  NBSIR 79-1910, 1979-10-01, URL: https://archive.org/details/purelybuoyantdif7919mcca
 
