@@ -7,8 +7,7 @@ This repository is a collection of various input files for the [Fire Dynamics Si
 
 Plume equations are important models in the field of fire safety engineering. They are used in hand calculations and zone models, to assess and design smoke control measures for facilities during fire risk assessments. One well known, and widely used, plume model is the "McCaffrey Plume". 
 
-McCaffrey performed experiments with a natural gas burner. He measured gas temperatures and velocities in the near field of purely buoyant diffusion flames. Based on center line measurements and photographs, into three distinct regions: continous flame, intermittend and plume. Different energy release rates were scaled to a "universal" fire, with length and velocity normalised by the energy release as $$^z/_Q^{^2/_5}$$ and  respectively. \\(inline\\), \\[ display \\] 
-$ \sum_{\forall i}{x_i^{2}} $
+McCaffrey performed experiments with a natural gas burner. He measured gas temperatures and velocities in the near field of purely buoyant diffusion flames. Based on center line measurements and photographs, into three distinct regions: continous flame, intermittend and plume. Different energy release rates were scaled to a "universal" fire, with length and velocity normalised by the energy release.
 
 ### Simulation input:
 Simple representation of McCaffreys experiments on purely buoyant diffusion flames. The mesh consists of cube-shaped cells with an edge length of 2 cm. 
